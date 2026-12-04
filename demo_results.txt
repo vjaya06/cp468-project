@@ -1,0 +1,6 @@
+3 minimax move: 4 value: 3 nodes: 82 chance nodes: 0 ms: 0.531
+3 alphabeta move: 4 value: 3 nodes: 36 chance nodes: 0 ms: 0.211
+3 expectiminimax move: 4 value: 1.954 nodes: 5266 chance nodes: 657 ms: 33.546
+5 minimax move: 12 value: 3 nodes: 626 chance nodes: 0 ms: 5.19
+5 alphabeta move: 12 value: 3 nodes: 130 chance nodes: 0 ms: 1.097
+5 expectiminimax move: 12 value: 1.934 nodes: 360626 chance nodes: 15025 ms: 3102.898
