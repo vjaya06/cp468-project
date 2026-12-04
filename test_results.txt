@@ -1,0 +1,17 @@
+test_agreement (test_search.Tests.test_agreement) ... ok
+test_chance (test_search.Tests.test_chance) ... ok
+test_draw (test_search.Tests.test_draw) ... ok
+test_expected_value (test_search.Tests.test_expected_value) ... ok
+test_state (test_search.Tests.test_state) ... ok
+test_tactics (test_search.Tests.test_tactics) ... ok
+test_win (test_search.Tests.test_win) ... ok
+test_chance (test_integration.IntegrationTests.test_chance) ... ok
+test_draw (test_integration.IntegrationTests.test_draw) ... ok
+test_interface (test_integration.IntegrationTests.test_interface) ... ok
+test_logger (test_integration.IntegrationTests.test_logger) ... ok
+test_stats (test_integration.IntegrationTests.test_stats) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.154s
+
+OK
