@@ -5,7 +5,7 @@ from game import Game, winning_lines
 
 @dataclass(frozen=True)
 class SearchResult:
-    move: int | None
+    move: "int | None"
     value: float
     nodes: int
     chance_nodes: int
